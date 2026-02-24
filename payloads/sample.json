@@ -1,0 +1,20 @@
+{
+  "user_name": "Mohamed Hedi Nasri",
+  "client_email": "mnasri@thesamurai.com",
+  "service_type": "eks",
+  "eks": {
+    "cluster_name": "my-eks-cluster",
+    "kubernetes_version": "1.29",
+    "vpc_id": "vpc-04bad41e8eaa1437d",
+    "subnet_ids": [
+      "subnet-09d92e44f52dbf249",
+      "subnet-05dba802bbfebaf8d",
+      "subnet-0efda0274179d1eea"
+    ],
+    "use_fargate": true,
+    "fargate_selectors": [
+      { "namespace": "default" },
+      { "namespace": "my-app", "labels": { "app": "web" } }
+    ]
+  }
+}
